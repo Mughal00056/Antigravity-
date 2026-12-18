@@ -1,0 +1,6 @@
+{
+  "name": "NovaCode IDE",
+  "description": "Professional Android code editor and mobile IDE with 50+ languages, real terminal, live HTML preview, Git/GitHub, Open VSX extensions, and AI coding assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

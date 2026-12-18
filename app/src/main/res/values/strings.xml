@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">NovaCode IDE</string>
+    <string name="tagline">Agentic Mobile Code Workspace</string>
+    <string name="dashboard_title">Workspaces</string>
+    <string name="action_new_project">New Project</string>
+    <string name="action_clone_repo">Clone Repo</string>
+    <string name="action_import_folder">Import Files</string>
+    <string name="action_command_palette">Command Palette</string>
+    <string name="action_run">Run</string>
+    <string name="action_save">Save</string>
+    <string name="tab_explorer">Explorer</string>
+    <string name="tab_search">Search</string>
+    <string name="tab_git">Source Control</string>
+    <string name="tab_extensions">Extensions</string>
+    <string name="tab_agent">Agent</string>
+    <string name="tab_terminal">Terminal</string>
+    <string name="tab_problems">Problems</string>
+    <string name="tab_output">Output</string>
+    <string name="tab_preview">Preview</string>
+    <string name="tab_debug">Debug</string>
+    <string name="tab_settings">Settings</string>
+</resources>
